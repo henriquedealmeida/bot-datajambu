@@ -1,0 +1,12 @@
+/node_modules
+
+# PM2 logs
+pm2-logs
+logs
+.pm2
+
+# Env
+.env
+
+# Whatsapp-web.js cache
+.wweb-js_auth/
