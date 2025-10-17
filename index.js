@@ -4,7 +4,6 @@ const mongoose = require('mongoose');
 const qrcode = require('qrcode-terminal');
 const cron = require('node-cron');
 
-const uri = "mongodb+srv://datajambu:dJ34iaBZ@cluster0.wkxzrm9.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 const DATABASE_NAME = 'datajambu'
 
 async function connectDB() {
